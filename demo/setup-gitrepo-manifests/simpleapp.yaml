@@ -15,7 +15,4 @@ spec:
 
       # do not match the upstream/local cluster, won't work
   targets:
-  - name: dev
-    clusterSelector:
-      matchLabels:
-        env: dev
+    - clusterName: k3s-test
