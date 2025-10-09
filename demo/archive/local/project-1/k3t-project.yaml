@@ -1,0 +1,9 @@
+apiVersion: management.cattle.io/v3
+kind: Project
+metadata:
+ name: p-merck-rbac-project
+ namespace: c-m-vwrbkhz2
+spec:
+ clusterName: c-m-vwrbkhz2
+ containerDefaultResourceLimit: {}
+ displayName: merck-rbac-project

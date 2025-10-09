@@ -1,0 +1,17 @@
+apiVersion: fleet.cattle.io/v1alpha1
+kind: GitRepo
+metadata:
+  name: fleet-rbac-setup
+  namespace: fleet-local
+spec:
+  branch: main
+  paths:
+    - demo/local
+  repo: https://github.com/harrisonbc/fleet-rbac-demo.git
+  targets:
+    - clusterSelector:
+        matchExpressions:
+          - key: provider.cattle.io
+            operator: NotIn
+            values:
+              - harvester

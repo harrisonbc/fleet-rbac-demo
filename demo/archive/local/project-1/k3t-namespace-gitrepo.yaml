@@ -1,0 +1,12 @@
+kind: GitRepo
+apiVersion: fleet.cattle.io/v1alpha1
+metadata:
+  name: k3t-namespace
+  namespace: fleet-default
+spec:
+  repo: https://github.com/harrisonbc/fleet-rbac-demo.git
+  paths:
+  - demo/k3t/project-1
+  branch: main 
+  targets:
+    - clusterName: k3s-test

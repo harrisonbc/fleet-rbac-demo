@@ -5,5 +5,4 @@ metadata:
   namespace: c-m-vwrbkhz2-p-merck-rbac-project
 projectName: c-m-vwrbkhz2:p-merck-rbac-project
 roleTemplateName: project-member
-userName: u-465mqnwz3p
-userPrincipalName: openldap_user://uid=abbie,cn=users,dc=dsm,dc=harrison,dc=local
+groupPrincipalName: openldap_group://cn=children,cn=groups,dc=dsm,dc=harrison,dc=local
