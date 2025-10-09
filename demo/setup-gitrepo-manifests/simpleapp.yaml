@@ -13,6 +13,5 @@ spec:
      
   targetNamespace: project1simpleapp
 
-      # do not match the upstream/local cluster, won't work
   targets:
     - clusterName: k3s-test
