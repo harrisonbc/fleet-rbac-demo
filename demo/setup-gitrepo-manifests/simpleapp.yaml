@@ -6,9 +6,9 @@ metadata:
   labels:
     team: one
 spec:
-  repo: https://github.com/harrisonbc/fleet-rbac.git
+  repo: https://github.com/harrisonbc/fleet-rbac-demo.git
   paths:
-  - wip2/simpleapp
+  - demo/simpleapp
   branch: main
      
   targetNamespace: project1simpleapp

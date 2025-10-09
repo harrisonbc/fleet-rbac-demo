@@ -6,8 +6,8 @@ metadata:
 spec:
   branch: main
   paths:
-    - wip2/local
-  repo: https://github.com/harrisonbc/fleet-rbac.git
+    - demo/local
+  repo: https://github.com/harrisonbc/fleet-rbac-demo.git
   targets:
     - clusterSelector:
         matchExpressions:

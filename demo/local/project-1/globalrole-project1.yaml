@@ -24,3 +24,11 @@ rules:
       - fleetworkspaces
     verbs:
       - '*'
+  - apiGroups:
+      - fleet.cattle.io
+    resources:
+      - bundledeployments
+    verbs:
+      - get
+      - list
+      - watch
