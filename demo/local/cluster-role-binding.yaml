@@ -1,0 +1,8 @@
+apiVersion: management.cattle.io/v3
+clusterName: local
+groupPrincipalName: openldap_group://cn=children,cn=groups,dc=dsm,dc=harrison,dc=local
+kind: ClusterRoleTemplateBinding
+metadata:
+  name: crtb-fleet-user
+  namespace: local
+roleTemplateName: rt-fleet-non-admin
