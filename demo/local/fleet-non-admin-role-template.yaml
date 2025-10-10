@@ -1,7 +1,5 @@
-administrative: false
 apiVersion: management.cattle.io/v3
 builtin: false
-clusterCreatorDefault: false
 context: cluster
 displayName: fleet-non-admin
 kind: RoleTemplate
