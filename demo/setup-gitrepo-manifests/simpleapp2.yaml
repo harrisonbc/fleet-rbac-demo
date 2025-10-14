@@ -1,0 +1,17 @@
+kind: GitRepo
+apiVersion: fleet.cattle.io/v1alpha1
+metadata:
+  name: simpleapp
+  namespace: project1
+  labels:
+    team: one
+spec:
+  repo: https://github.com/harrisonbc/fleet-rbac-demo.git
+  paths:
+  - demo/simpleapp2
+  branch: main
+     
+  targetNamespace: project1simpleapp
+
+  targets:
+    - clusterName: k3s-test
