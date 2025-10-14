@@ -9,6 +9,7 @@ spec:
   repo: https://github.com/harrisonbc/fleet-rbac-demo.git
   paths:
   - demo/simpleapp
+  - demo/simpleapp2
   branch: main
      
   targetNamespace: project1simpleapp
