@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Namespace
 metadata:
  annotations:
-   field.cattle.io/projectId: c-m-vwrbkhz2:p-merck-rbac-project
+   field.cattle.io/projectId: c-m-vwrbkhz2:p-demo-project1
  name: project1simpleapp
 spec:
  finalizers:
